@@ -2,6 +2,10 @@
 
 # Laravel Go US Privacy Assessments
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-us-privacy-assessments?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-us-privacy-assessments/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-us-privacy-assessments/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-us-privacy-assessments/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-us-privacy-assessments?style=flat-square)](LICENSE.md)
+
 Data protection assessments under the US state privacy laws for [Laravel for Go](https://go.laravel.com): for processing that presents a heightened risk of harm to consumers (targeted advertising, sale of personal data, profiling, sensitive data), weigh the benefits to the business, the consumer and the public against the risks, scored likelihood x impact (1 to 3, LINDDUN threats) before and after the safeguards. Approve it, review it periodically, and let `Candidates` list the [laravel-go-us-privacy-notices](https://github.com/jeffersongoncalves/laravel-go-us-privacy-notices) processing activities that likely still need one.
 
 Go port of [jeffersongoncalves/laravel-us-privacy-assessments](https://github.com/jeffersongoncalves/laravel-us-privacy-assessments).
